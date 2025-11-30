@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenni Opiskelija – Portfolio</title>
+    <meta name="description" content="Jenni Opiskelijan yksinkertainen portfolio, jossa esitellään osaamista ja harrastuksia.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>Jenni Opiskelija</h1>
+            <p id="age-text" class="lead">Olen ...</p>
+
+            <nav aria-label="Päävalikko">
+                <ul class="nav-list">
+                    <li><a href="#esittely">Esittely</a></li>
+                    <li><a href="#osaaminen">Osaaminen</a></li>
+                    <li><a href="#harrastukset">Harrastukset</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="esittely" aria-labelledby="esittely-otsikko">
+            <h2 id="esittely-otsikko">Esittely</h2>
+            <p>
+                Olen Jenni, aloitteleva web-kehittäjä ja opiskelija. 
+                Opettelen tällä hetkellä HTML:ää, CSS:ää ja JavaScriptiä.
+            </p>
+
+            <figure class="profile-image">
+                <img src="https://cdn-icons-png.freepik.com/256/6833/6833605.png?semt=ais_white_label" 
+                     alt="Kuvitteellinen profiilikuva Jenni Opiskelijasta katsomassa tietokonetta.">
+                <figcaption>Kuvitteellinen kuva Jenni Opiskelijasta.</figcaption>
+            </figure>
+        </section>
+
+        <section id="osaaminen" aria-labelledby="osaaminen-otsikko">
+            <h2 id="osaaminen-otsikko">Osaaminen</h2>
+
+            <article>
+                <h3>Tekniset taidot</h3>
+                <ul>
+                    <li>HTML – perusrakenne ja semanttiset tagit</li>
+                    <li>CSS – perusmuotoilu ja responsiivisuus</li>
+                    <li>JavaScript – yksinkertaiset toiminnot</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Muita taitoja</h3>
+                <ul>
+                    <li>Tiimityö ja kommunikointi</li>
+                    <li>Perustason versionhallinta (Git & GitHub)</li>
+                    <li>Itsenäinen oppiminen ja ongelmanratkaisu</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="harrastukset" aria-labelledby="harrastukset-otsikko">
+            <h2 id="harrastukset-otsikko">Harrastukset ja kiinnostuksen kohteet</h2>
+            <p>
+                Vapaa-ajallani tykkään pelata videopelejä, kuunnella musiikkia ja opetella uutta ohjelmoinnista.
+                Tykkään myös käydä kävelyillä ja viettää aikaa kavereiden kanssa.
+            </p>
+            <ul>
+                <li>Ohjelmointi ja pienet projektit</li>
+                <li>Musiikin kuuntelu</li>
+                <li>Videopelit</li>
+                <li>Ulkoilu</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2025 Aada Opiskelija</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
